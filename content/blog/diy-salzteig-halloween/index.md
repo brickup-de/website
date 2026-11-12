@@ -50,3 +50,7 @@ Anschließend habe ich die ausgekühlten Figuren mit Acrylfarbe bemalt.
 
 [![](orange-cat.jpg "Katze")](orange-cat.jpg)
 [![](blue-pumpky.jpg "Kürbis-/Erdbeergeist")](blue-pumpky.jpg)
+
+Auf die gleiche Art und Weise habe ich eine Woche später noch weitere Geister hergestellt. Anlass war eine große Produktivsetzung auf Arbeit (in deren Kontext das "OA" Sinn ergibt).
+
+[![](oa-ghosts.jpg "7 Geister")](oa-ghosts.jpg)
