@@ -1,5 +1,8 @@
 ---
 author: Tobias Buckdahn
+cover:
+  alt: Handgekrakeltes Telefonbuch auf Karopapier
+  image: cover.jpg
 date: "2009-08-06"
 tags:
   - text
