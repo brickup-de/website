@@ -31,6 +31,11 @@ taxonomies:
   tag: tags
   colour: colours
 
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+
 menu:
   main:
     - name: Familie
