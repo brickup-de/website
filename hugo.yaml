@@ -90,6 +90,9 @@ params:
     iconHeight: "32"
 
   socialIcons:
+    - name: links
+      title: "Links, meine kleine Lesezeichenliste"
+      url: "https://links.brickup.de"
     - name: brickcamp
       title: "BrickCamp, ein Nachschlagewerk für LEGO® Bautechniken"
       url: "https://brick.camp"
